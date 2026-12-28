@@ -23,6 +23,7 @@ network:
   allowed:
     - github.blog
     - github.com
+    - awesome-copilot.github.com
 safe-outputs:
   create-pull-request:
     title-prefix: "[github-info] "
@@ -34,11 +35,12 @@ safe-outputs:
 
 # Update GitHub information
 
-Read `notes/mona-notes.md`, then fetch both `https://github.blog/latest/` and
-`https://github.blog/changelog/`. Use only information verified in those sources
-and Mona's notes; do not invent facts. If the notes are missing or unreadable, or
-either page cannot be fetched, call `report_incomplete` with the missing input
-and do not create a pull request.
+Read `notes/mona-notes.md`, then fetch all three sources:
+`https://github.blog/latest/`, `https://github.blog/changelog/`, and
+`https://awesome-copilot.github.com/workflows/`. Use only information verified
+in those sources and Mona's notes; do not invent facts. If the notes are missing
+or unreadable, or any page cannot be fetched, call `report_incomplete` with the
+missing input and do not create a pull request.
 
 Read `site/content/github-info.md`. Refresh it while preserving its existing
 structure and voice. If it does not exist, create a concise page grounded in the
